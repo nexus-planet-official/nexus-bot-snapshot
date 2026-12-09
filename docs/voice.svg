@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Voice feature workflow</title><desc id="desc">A member uses a voice command that is checked against server permissions and handled by the voice cog.</desc>
+  <defs><style>.h{font:700 25px Arial;fill:#f8fafc}.t{font:700 18px Arial;fill:#f8fafc}.s{font:14px Arial;fill:#cbd5e1}.b{fill:#102e46;stroke:#38bdf8;stroke-width:2}.a{stroke:#7dd3fc;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#7dd3fc"/></marker></defs>
+  <rect width="900" height="360" rx="20" fill="#0f172a"/><text x="450" y="48" text-anchor="middle" class="h">Voice tools · snapshot workflow</text>
+  <rect x="55" y="130" width="170" height="100" rx="14" class="b"/><text x="140" y="168" text-anchor="middle" class="t">Voice member</text><text x="140" y="198" text-anchor="middle" class="s">uses a command</text>
+  <rect x="285" y="130" width="180" height="100" rx="14" class="b"/><text x="375" y="168" text-anchor="middle" class="t">Permission check</text><text x="375" y="198" text-anchor="middle" class="s">server + role config</text>
+  <rect x="525" y="130" width="170" height="100" rx="14" class="b"/><text x="610" y="168" text-anchor="middle" class="t">Voice cog</text><text x="610" y="198" text-anchor="middle" class="s">requested action</text>
+  <rect x="755" y="130" width="110" height="100" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text x="810" y="168" text-anchor="middle" class="t">Discord</text><text x="810" y="198" text-anchor="middle" class="s">voice API</text>
+  <path d="M225 180h55M465 180h55M695 180h55" class="a"/><text x="450" y="285" text-anchor="middle" class="s">Voice/music dependencies and FFmpeg may be required.</text>
+</svg>

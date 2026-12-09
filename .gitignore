@@ -1,0 +1,23 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime data
+*.db
+*.sqlite
+*.sqlite3
+*.log
+/data/warnings.json
+/data/suggestions.json
+/data/giveaways.json
+
+# Test and editor artifacts
+.pytest_cache/
+.vscode/

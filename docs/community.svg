@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Community support workflow</title><desc id="desc">Members submit suggestions or open tickets for staff to review.</desc>
+  <defs><style>.h{font:700 25px Arial;fill:#f8fafc}.t{font:700 18px Arial;fill:#f8fafc}.s{font:14px Arial;fill:#cbd5e1}.b{fill:#30214b;stroke:#c084fc;stroke-width:2}.a{stroke:#d8b4fe;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#d8b4fe"/></marker></defs>
+  <rect width="900" height="360" rx="20" fill="#0f172a"/><text x="450" y="48" text-anchor="middle" class="h">Community support · snapshot workflow</text>
+  <rect x="45" y="130" width="170" height="100" rx="14" class="b"/><text x="130" y="168" text-anchor="middle" class="t">Member request</text><text x="130" y="198" text-anchor="middle" class="s">suggestion / support</text>
+  <rect x="285" y="80" width="190" height="90" rx="14" class="b"/><text x="380" y="118" text-anchor="middle" class="t">Suggestion channel</text><text x="380" y="145" text-anchor="middle" class="s">review + reactions</text>
+  <rect x="285" y="210" width="190" height="90" rx="14" class="b"/><text x="380" y="248" text-anchor="middle" class="t">Ticket flow</text><text x="380" y="275" text-anchor="middle" class="s">staff support</text>
+  <rect x="555" y="130" width="170" height="100" rx="14" class="b"/><text x="640" y="168" text-anchor="middle" class="t">Staff response</text><text x="640" y="198" text-anchor="middle" class="s">configured roles</text>
+  <rect x="775" y="130" width="95" height="100" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text x="822" y="168" text-anchor="middle" class="t">Outcome</text><text x="822" y="198" text-anchor="middle" class="s">reply</text>
+  <path d="M215 170l65-45M215 195l65 55M475 125l75 35M475 255l75-45M725 180h45" class="a"/>
+</svg>

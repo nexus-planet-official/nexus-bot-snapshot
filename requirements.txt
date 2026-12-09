@@ -1,0 +1,16 @@
+discord.py[voice]
+google-generativeai
+python-dotenv
+gTTS
+yt-dlp
+aiohttp
+SpeechRecognition
+Pillow
+matplotlib
+spotipy
+numpy
+lyrics-extractor
+psutil
+pydub
+ffmpeg-python
+Flask

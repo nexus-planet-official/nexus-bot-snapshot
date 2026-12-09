@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Moderation workflow in this snapshot</title><desc id="desc">A message passes through permission and moderation checks, then may be logged or acted upon.</desc>
+  <defs><style>.h{font:700 25px Arial;fill:#f8fafc}.t{font:700 18px Arial;fill:#f8fafc}.s{font:14px Arial;fill:#cbd5e1}.b{fill:#172554;stroke:#60a5fa;stroke-width:2}.a{stroke:#93c5fd;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#93c5fd"/></marker></defs>
+  <rect width="900" height="360" rx="20" fill="#0f172a"/><text x="450" y="48" text-anchor="middle" class="h">Moderation &amp; security · snapshot workflow</text>
+  <rect x="35" y="125" width="175" height="105" rx="14" class="b"/><text x="122" y="165" text-anchor="middle" class="t">Server event</text><text x="122" y="195" text-anchor="middle" class="s">message / member</text>
+  <rect x="265" y="125" width="175" height="105" rx="14" class="b"/><text x="352" y="165" text-anchor="middle" class="t">Checks</text><text x="352" y="195" text-anchor="middle" class="s">roles + configured rules</text>
+  <rect x="495" y="75" width="175" height="105" rx="14" fill="#3f1d25" stroke="#fb7185" stroke-width="2"/><text x="582" y="115" text-anchor="middle" class="t">Moderation action</text><text x="582" y="145" text-anchor="middle" class="s">warn / filter / respond</text>
+  <rect x="495" y="225" width="175" height="90" rx="14" class="b"/><text x="582" y="263" text-anchor="middle" class="t">Configured logs</text><text x="582" y="290" text-anchor="middle" class="s">where supported</text>
+  <rect x="725" y="125" width="145" height="105" rx="14" fill="#422006" stroke="#fbbf24" stroke-width="2"/><text x="797" y="165" text-anchor="middle" class="t">Not a guarantee</text><text x="797" y="195" text-anchor="middle" class="s">review before use</text>
+  <path d="M210 177h50M440 165l50-40M440 190l50 75M670 125h50M670 265c60 0 60-50 55-55" class="a"/>
+</svg>

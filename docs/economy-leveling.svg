@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Economy and leveling workflow</title><desc id="desc">Member activity updates shared user data used by balances, shop, and profile commands.</desc>
+  <defs><style>.h{font:700 25px Arial;fill:#f8fafc}.t{font:700 18px Arial;fill:#f8fafc}.s{font:14px Arial;fill:#cbd5e1}.b{fill:#12352c;stroke:#34d399;stroke-width:2}.a{stroke:#6ee7b7;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#6ee7b7"/></marker></defs>
+  <rect width="900" height="360" rx="20" fill="#0f172a"/><text x="450" y="48" text-anchor="middle" class="h">Economy &amp; leveling · snapshot workflow</text>
+  <rect x="50" y="130" width="170" height="100" rx="14" class="b"/><text x="135" y="168" text-anchor="middle" class="t">Member activity</text><text x="135" y="198" text-anchor="middle" class="s">commands + messages</text>
+  <rect x="285" y="130" width="180" height="100" rx="14" class="b"/><text x="375" y="168" text-anchor="middle" class="t">User database</text><text x="375" y="198" text-anchor="middle" class="s">shared SQLite records</text>
+  <rect x="530" y="70" width="155" height="90" rx="14" class="b"/><text x="607" y="108" text-anchor="middle" class="t">Wallet + shop</text><text x="607" y="135" text-anchor="middle" class="s">JSON shop catalog</text>
+  <rect x="530" y="205" width="155" height="90" rx="14" class="b"/><text x="607" y="243" text-anchor="middle" class="t">XP + profile</text><text x="607" y="270" text-anchor="middle" class="s">levels + card</text>
+  <rect x="745" y="130" width="120" height="100" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text x="805" y="168" text-anchor="middle" class="t">Member view</text><text x="805" y="198" text-anchor="middle" class="s">commands</text>
+  <path d="M220 180h60M465 155l60-40M465 205l60 40M685 115c50 0 30 55 60 55M685 250c50 0 30-55 60-55" class="a"/>
+</svg>

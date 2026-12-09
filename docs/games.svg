@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-labelledby="title desc">
+  <title id="title">Games and entertainment workflow</title><desc id="desc">A member selects an interactive game and receives a response from its cog.</desc>
+  <defs><style>.h{font:700 25px Arial;fill:#f8fafc}.t{font:700 18px Arial;fill:#f8fafc}.s{font:14px Arial;fill:#cbd5e1}.b{fill:#3a2611;stroke:#fbbf24;stroke-width:2}.a{stroke:#fcd34d;stroke-width:3;fill:none;marker-end:url(#m)}</style><marker id="m" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0 0v6l9-3z" fill="#fcd34d"/></marker></defs>
+  <rect width="900" height="360" rx="20" fill="#0f172a"/><text x="450" y="48" text-anchor="middle" class="h">Games &amp; entertainment · snapshot workflow</text>
+  <rect x="55" y="130" width="170" height="100" rx="14" class="b"/><text x="140" y="168" text-anchor="middle" class="t">Player</text><text x="140" y="198" text-anchor="middle" class="s">starts a game</text>
+  <rect x="285" y="75" width="165" height="85" rx="14" class="b"/><text x="367" y="111" text-anchor="middle" class="t">Tic-Tac-Toe</text><text x="367" y="138" text-anchor="middle" class="s">interactive view</text>
+  <rect x="285" y="210" width="165" height="85" rx="14" class="b"/><text x="367" y="246" text-anchor="middle" class="t">Quiz / RPS</text><text x="367" y="273" text-anchor="middle" class="s">game extensions</text>
+  <rect x="520" y="130" width="155" height="100" rx="14" class="b"/><text x="597" y="168" text-anchor="middle" class="t">Game state</text><text x="597" y="198" text-anchor="middle" class="s">buttons + rules</text>
+  <rect x="745" y="130" width="120" height="100" rx="14" fill="#1e293b" stroke="#94a3b8" stroke-width="2"/><text x="805" y="168" text-anchor="middle" class="t">Result</text><text x="805" y="198" text-anchor="middle" class="s">Discord reply</text>
+  <path d="M225 170l55-50M225 195l55 55M450 118l65 42M450 252l65-42M675 180h60" class="a"/>
+</svg>

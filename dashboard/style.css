@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap');
+
+:root {
+    --bg-color: #2c2f33;
+    --card-bg-color: #23272a;
+    --text-color: #ffffff;
+    --start-color: #43b581;
+    --restart-color: #faa61a;
+    --stop-color: #f04747;
+}
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: var(--card-bg-color);
+    padding: 2.5rem;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    font-size: 1rem;
+    color: #b9bbbe;
+}
+
+.status-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 1.5rem 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.status-indicator {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    margin-left: 10px;
+    background-color: #b9bbbe; /* Default: Gray */
+}
+
+.status-indicator.online {
+    background-color: var(--start-color);
+}
+
+.status-indicator.offline {
+    background-color: var(--stop-color);
+}
+
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.btn {
+    font-family: 'Cairo', sans-serif;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.start-btn {
+    background-color: var(--start-color);
+    color: var(--text-color);
+}
+
+.restart-btn {
+    background-color: var(--restart-color);
+    color: var(--text-color);
+}
+
+.stop-btn {
+    background-color: var(--stop-color);
+    color: var(--text-color);
+}
